@@ -1,2 +1,3 @@
-This is the first page.
-Second line.
+This is the content of Page1.
+Registration page
+.
