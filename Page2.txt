@@ -1,4 +1,0 @@
-This is the content of Page2.txt
-Hello Page2!!
-Welcome Page2!
-
